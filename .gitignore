@@ -12,6 +12,7 @@ dist/
 
 # ---- Environments & tooling -------------------------------------------
 .env
+.env.oauth21
 .venv/
 venv/
 .idea/
