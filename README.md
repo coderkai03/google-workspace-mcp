@@ -171,6 +171,7 @@ uv run main.py --tools gmail drive
 | `MCP_ENABLE_OAUTH21` | Set to `true` for OAuth 2.1 support |
 | `EXTERNAL_OAUTH21_PROVIDER` | Set to `true` for external OAuth flow with bearer tokens (requires OAuth 2.1) |
 | `WORKSPACE_MCP_STATELESS_MODE` | Set to `true` for stateless operation (requires OAuth 2.1) |
+| `CORS_ALLOWED_ORIGINS` | Comma-separated list of allowed CORS origins (default: `http://localhost:3000`) |
 
 </td></tr>
 </table>
@@ -1286,3 +1287,5 @@ Validations:
 <div align="center">
 <img width="842" alt="Batch Emails" src="https://github.com/user-attachments/assets/0876c789-7bcc-4414-a144-6c3f0aaffc06" />
 </div>
+#   g o o g l e - w o r k s p a c e - m c p  
+ 

@@ -235,6 +235,7 @@ uvx workspace-mcp --tools gmail drive --tool-tier extended
 | `WORKSPACE_MCP_PORT` | Server port (default: `8000`) |
 | `WORKSPACE_EXTERNAL_URL` | External URL for reverse proxy setups |
 | `GOOGLE_MCP_CREDENTIALS_DIR` | Custom credentials storage path |
+| `CORS_ALLOWED_ORIGINS` | Comma-separated list of allowed CORS origins (default: `http://localhost:3000`) |
 
 ---
 

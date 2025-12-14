@@ -1,4 +1,5 @@
 import logging
+import os
 from typing import List, Optional
 from importlib import metadata
 
@@ -6,6 +7,7 @@ from fastapi.responses import HTMLResponse, JSONResponse, FileResponse
 from starlette.applications import Starlette
 from starlette.requests import Request
 from starlette.middleware import Middleware
+from starlette.middleware.cors import CORSMiddleware
 
 from fastmcp import FastMCP
 from fastmcp.server.auth.providers.google import GoogleProvider
